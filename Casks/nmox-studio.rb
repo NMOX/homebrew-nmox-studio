@@ -1,6 +1,6 @@
 cask "nmox-studio" do
-  version "3.12.0"
-  sha256 "f0b3dc9b72a4b1f0b509c56be4eec23627e260cdb4adee706030202712600154"
+  version "3.13.1"
+  sha256 "508f778b6b71e7257071deb0385fe897d15d3090736eb7a3220b3283486aeddb"
 
   url "https://github.com/NMOX/NMOX-Studio/releases/download/v#{version}/NMOX-Studio-#{version}-macos.dmg"
   name "NMOX Studio"
